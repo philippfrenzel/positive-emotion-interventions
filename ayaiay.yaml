@@ -1,0 +1,29 @@
+apiVersion: v1
+kind: Pack
+metadata:
+  name: positive-emotion-interventions
+  version: 1.0.0
+  display_name: Positive Emotion Micro-Interventions
+  description: 'PERMA-P: Reduziert Stress und erhoeht Fokus durch gezielte Micro-Interventionen. Liefert 1 Satz Anerkennung
+    plus 1 Satz Orientierung plus 1 naechsten Schritt.'
+  repository: https://github.com/philippfrenzel/positive-emotion-interventions
+  license: MIT
+  author:
+    name: Philipp Frenzel
+  keywords:
+  - perma
+  - positive-psychology
+  - motivation
+  - coaching
+  - interventions
+spec:
+  skills:
+  - name: positive-emotion-interventions
+    display_name: Positive Emotion Micro-Interventions
+    description: 'PERMA-P: Reduziert Stress und erhoeht Fokus durch gezielte Micro-Interventionen. Liefert 1 Satz Anerkennung
+      plus 1 Satz Orientierung plus 1 naechsten Schritt.'
+    path: ./skills/SKILL.md
+    tags:
+    - perma
+    - motivation
+    - intervention
